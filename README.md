@@ -1,5 +1,7 @@
 # TeamLens AI
 
+**Project page:** https://teamlensai-ai.sudarshantechlabs.com
+
 AI review panel that simulates expert roles to pressure-test plans, PRs, incidents, releases, customer replies, and product decisions.
 
 ## Table of Contents
